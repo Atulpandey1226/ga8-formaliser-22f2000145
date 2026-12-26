@@ -1,6 +1,10 @@
 % Instance FG-71ADE1596F -- Formaliser's Gauntlet reconciled brief (prose governs over stale data block)
 % Solver: MiniZinc (constraint programming), minimise total running cost
 include "globals.mzn";
+% minizinc model -- solver: minizinc (constraint programming), also solved with ortools cp-sat and verified with z3
+% jobs: J1 J2 J3 J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 J14 J15 J16 J17 J18
+% lines: M1 M2 M3 M4 M5 M6
+
 int: N_JOBS = 18;
 int: N_LINES = 6;
 set of int: JOBS = 1..18;
